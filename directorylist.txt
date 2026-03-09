@@ -1,0 +1,10 @@
+ Volume in drive D is New Volume
+ Volume Serial Number is E6B0-DD10
+
+ Directory of D:\GithubDemo
+
+03/09/2026  10:36 AM    <DIR>          .
+03/09/2026  10:36 AM                 0 directorylist.txt
+03/09/2026  10:31 AM    <DIR>          TutorialFiveDemo
+               1 File(s)              0 bytes
+               2 Dir(s)  116,667,764,736 bytes free
